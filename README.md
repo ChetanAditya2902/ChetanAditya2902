@@ -2,7 +2,8 @@
 <h3 align="center">Software Engineer | Full-Stack & Enterprise Application Development</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/chetan-aditya-dasari" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/adityacd/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://chetanaditya2902.github.io/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-1E3A8A?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://leetcode.com/u/Chetan_Aditya_Dasari/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="mailto:chetanaditya.2110@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
@@ -10,10 +11,10 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently building the **MyLighting B2B Portal** and leading data workstreams on the **FLOS Data Migration** project at **Signify Innovation Labs**
+- 🔭 Currently building the **MyLighting B2B Platform** at **Signify Innovation Labs**, used by 100K+ users across 20+ markets
+- 🔄 Owned the PostgreSQL ETL for the **FLOS** Salesforce to SAP Cloud migration, which saved **€1.5M**
 - 💡 2+ years building full-stack and enterprise-grade applications across Java, Python, and JavaScript/TypeScript ecosystems
 - 🛠️ Experienced with React, Spring Boot, microservices, REST/OData APIs, and cloud platforms (AWS)
-- 🔄 Migrated business-critical data from Salesforce to SAP Cloud with **100% data integrity**
 - 🏆 Signify **Digital Monthly Award** (Oct 2025) — ownership, rapid learning, and delivery of enterprise solutions
 - 🤝 Actively use AI-assisted development (GitHub Copilot, ChatGPT) to accelerate delivery
 - 🌱 Always exploring new tools in cloud, testing, and scalable system design
@@ -64,9 +65,8 @@
 
 ### 📌 Featured Projects
 
-**[SportPulse](#)** — Full-Stack Sports Platform
-*(Link coming soon)*
-A full-stack sports platform covering F1, Cricket, and Football, built with ReactJS, TypeScript, and a Java/Spring Boot backend. Designed modular microservices and PostgreSQL data models to support scalable data management across sports data, schedules, and statistics. Implemented JWT-based authentication and authorization to secure user registration, login, and protected resources. Containerized services with Docker and set up deployment workflows for AWS. Built following clean architecture principles with automated testing and an Agile development workflow, aiming for a maintainable, enterprise-style application rather than a one-off demo.
+**[SportPulse](https://github.com/ChetanAditya2902/SportPulse)** — Full-Stack Sports Platform
+A full-stack sports platform covering F1, Cricket, and Football, built with Next.js, React, TypeScript and Tailwind CSS on a Java/Spring Boot backend. Designed modular microservices and PostgreSQL data models to support scalable data management across sports data, schedules, and statistics. Implemented JWT-based authentication and authorization to secure user registration, login, and protected resources. Containerized the frontend and backend with Docker and deployed them on Google Cloud Platform (GCP). Built following clean architecture principles with automated testing and an Agile development workflow, aiming for a maintainable, enterprise-style application rather than a one-off demo.
 
 **[Timetable_Generator](https://github.com/ChetanAditya2902/Timetable_Generator)** — Python
 A constraint-based scheduling engine that automatically generates conflict-free academic timetables. Models both hard constraints (faculty and classroom availability, no double-booking) and soft constraints (faculty preferences, balanced teaching workload) to produce schedules that satisfy institutional rules while minimizing conflicts. Uses Python data structures to efficiently represent and search through complex scheduling combinations, and supports CSV import/export so timetable data can be loaded from and shared back into existing academic workflows. Built and validated in collaboration with faculty to ensure the generated schedules matched real-world constraints, not just theoretical ones.
@@ -90,14 +90,15 @@ A desktop event management application built with Java Swing, letting users crea
 - **[ContactManagementSystem](https://github.com/ChetanAditya2902/ContactManagementSystem)** (Java) — Contact management application
 - **[ReactJs_ToDoList](https://github.com/ChetanAditya2902/ReactJs_ToDoList)** (JavaScript) — To-do list app built with React
 - **[Password_Strength.github.io](https://github.com/ChetanAditya2902/Password_Strength.github.io)** (HTML) — Password strength checker, hosted via GitHub Pages
-- **[CTF-WRITEUPS](https://github.com/ChetanAditya2902/CTF-WRITEUPS)** & **[CTF_BOT](https://github.com/ChetanAditya2902/CTF_BOT)** (Python) — Capture-the-flag writeups and automation from Amrita's Cybersecurity Team
+- **[CTF_BOT](https://github.com/ChetanAditya2902/CTF_BOT)** (Python) — Discord bot for Amrita's Cybersecurity Team that tracks CTF events and leaderboards via the CTFtime API
 - **[Cryptography](https://github.com/ChetanAditya2902/Cryptography)**, **[Forensics](https://github.com/ChetanAditya2902/Forensics)**, **[Reverse-Engineering](https://github.com/ChetanAditya2902/Reverse-Engineering)** — Security coursework and exercises
 - **ReactJs_Lab1–4** — React coursework labs
 
 ---
 
 ### 📫 Reach Me
+- 🌐 [Portfolio](https://chetanaditya2902.github.io/)
 - 📧 chetanaditya.2110@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/chetan-aditya-dasari)
+- 💼 [LinkedIn](https://www.linkedin.com/in/adityacd/)
 - 🧩 [LeetCode](https://leetcode.com/u/Chetan_Aditya_Dasari/)
 - 📱 +91 93905 99210
